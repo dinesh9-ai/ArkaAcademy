@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Akra – Industry-Grade Projects for Engineering Students</title>
+<title>Arka – Industry-Grade Projects for Engineering Students</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -275,7 +275,7 @@ section{padding:64px 0}.rail{left:12.5%;right:12.5%}.nodes button{font-size:12px
 </style>
 </head>
 <body>
-<nav><div class="in"><a class="logo" href="#top"><i></i>Akra</a>
+<nav><div class="in"><a class="logo" href="#top"><i></i>Arka</a>
 <ul><li><a href="#about">About</a></li><li><a href="#roadmap">Roadmap</a></li><li><a href="#quiz">Find yours</a></li><li><a href="#tracks">Tracks</a></li><li><a href="#clubs">Clubs</a></li><li><a href="#mentoring">Mentoring</a></li><li><a href="#research">Research</a></li><li><a href="#offer">Partner</a></li></ul>
 <a class="btn" style="padding:9px 20px;font-size:14px" href="#offer">Make an offer</a><button id="mb" aria-label="Open menu" aria-expanded="false">☰</button></div><div id="bar"></div></nav>
 
@@ -303,7 +303,7 @@ section{padding:64px 0}.rail{left:12.5%;right:12.5%}.nodes button{font-size:12px
 <section id="roadmap" style="padding-top:0"><div class="wrap">
 <p class="k">Academic integration</p>
 <h2>A semester-by-semester engagement roadmap</h2>
-<p class="lead">Select a semester to see how Akra works with students at each stage.</p>
+<p class="lead">Select a semester to see how Arka works with students at each stage.</p>
 <div class="road"><div class="rail"><b id="fill"></b></div><div class="nodes" id="nodes" role="tablist" aria-label="Semesters"></div></div>
 <div class="stairs" id="stairs" aria-hidden="true"></div>
 <div class="panel" id="panel" aria-live="polite"></div>
@@ -364,16 +364,16 @@ section{padding:64px 0}.rail{left:12.5%;right:12.5%}.nodes button{font-size:12px
 <div class="row"><div class="lb">Department</div><div class="opts" id="dept"></div></div>
 <div class="row"><div class="lb">Semester scope (choose any)</div><div class="opts" id="sem"></div></div>
 </div>
-<div class="sum"><h3>Your pilot proposal</h3><dl id="dl"></dl><a class="btn" id="send" href="#">Send this to Akra</a></div>
+<div class="sum"><h3>Your pilot proposal</h3><dl id="dl"></dl><a class="btn" id="send" href="#">Send this to Arka</a></div>
 </div>
 </div></section>
 
 <footer class="cta"><div class="wrap">
 <p class="k">Next steps</p>
-<h2>Partner with Akra today</h2>
+<h2>Partner with Arka today</h2>
 <p class="lead" style="color:#b9c7dc">Let us collaborate to raise the bar for student project engineering.</p>
 <div class="links"><a href="tel:+91XXXXXXXXXX">📞 +91 93907 44355</a><a href="mailto:arkaedu.tech@gmail.com">✉️ arkaedu.tech@gmail.com</a></div>
-<div class="fine">© Akra – Academic Project Partnership</div>
+<div class="fine">© Arka – Academic Project Partnership</div>
 </div></footer>
 <canvas id="cf" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:80" aria-hidden="true"></canvas>
 <button class="pill" id="pill" hidden aria-label="Open my shortlist">♥ <b id="pc">0</b></button>
@@ -463,8 +463,8 @@ $('#dept').innerHTML=dep.map(d=>`<button aria-pressed="${d==dsel}">${d}</button>
 $('#sem').innerHTML=sm.map(d=>`<button aria-pressed="${ssel.has(d)}">${d}</button>`).join('');
 function sum(){const n=$('#bs').value;$('#bsv').textContent=n;const s=[...ssel].join(', ')||'To be discussed';
  $('#dl').innerHTML=`<dt>Batch</dt><dd>${n} students</dd><dt>Department</dt><dd>${full[dsel]}</dd><dt>Scope</dt><dd>${s}</dd><dt>Format</dt><dd>Institutional pilot</dd>`;
- const body=`Hello Akra team,\n\nWe would like to propose a pilot partnership.\n\nBatch size: ${n} students\nDepartment: ${full[dsel]}\nSemester scope: ${s}\n\nPlease share next steps.`;
- $('#send').href='mailto:contact@akra.io?subject='+encodeURIComponent('Partnership offer – '+full[dsel])+'&body='+encodeURIComponent(body)}
+ const body=`Hello Arka team,\n\nWe would like to propose a pilot partnership.\n\nBatch size: ${n} students\nDepartment: ${full[dsel]}\nSemester scope: ${s}\n\nPlease share next steps.`;
+ $('#send').href='mailto:arkaedu.tech@gmail.com?subject='+encodeURIComponent('Partnership offer – '+full[dsel])+'&body='+encodeURIComponent(body)}
 $('#bs').oninput=sum;
 $('#dept').onclick=e=>{const b=e.target.closest('button');if(!b)return;dsel=b.textContent;document.querySelectorAll('#dept button').forEach(x=>x.setAttribute('aria-pressed',x==b));sum()};
 $('#sem').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=b.textContent;ssel.has(t)?ssel.delete(t):ssel.add(t);b.setAttribute('aria-pressed',ssel.has(t));sum()};
@@ -475,7 +475,7 @@ $('#mb').onclick=()=>{const o=$('nav ul').classList.toggle('open');$('#mb').setA
 function save(t,k){const had=S.has(t);had?S.delete(t):S.set(t,k);shl();if(!had)burst(LP[0],LP[1]);return S.has(t)}
 function shl(){const L=[...S];$('#pc').textContent=L.length;$('#pill').hidden=!L.length;
  $('#sl').innerHTML=L.map(([t,k])=>`<li><span>${t}<small>${k}</small></span><button data-t="${t}" aria-label="Remove ${t}">✕</button></li>`).join('');
- $('#em').href='mailto:contact@akra.io?subject='+encodeURIComponent('Projects I’m interested in')+'&body='+encodeURIComponent('Hi Akra,\n\nI’d like to work on:\n'+L.map(([t,k])=>'- '+t+' ('+k+')').join('\n'));
+ $('#em').href='mailto:arkaedu.tech@gmail.com?subject='+encodeURIComponent('Projects I’m interested in')+'&body='+encodeURIComponent('Hi Arka,\n\nI’d like to work on:\n'+L.map(([t,k])=>'- '+t+' ('+k+')').join('\n'));
  if(!L.length)$('#sheet').hidden=true}
 $('#pill').onclick=()=>$('#sheet').hidden=!$('#sheet').hidden;
 $('#sl').onclick=e=>{const b=e.target.closest('button');if(b){save(b.dataset.t);tracks(ti)}};
@@ -509,7 +509,7 @@ function burst(x,y){if(RM)return;const d=devicePixelRatio||1;cf.width=innerWidth
  if(!ca)(function f(){cx.clearRect(0,0,innerWidth,innerHeight);CP=CP.filter(p=>p.l>0);CP.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.25;p.l--;cx.globalAlpha=p.l/60;cx.fillStyle=p.c;cx.fillRect(p.x,p.y,p.w,p.w*.6)});ca=CP.length?requestAnimationFrame(f):0})()}
 /* orbit */
 var OR=[['ECE','#d9480f','28%',40,0,['ESP32','MQTT','ARM','LiDAR','DSP']],['Data & AI','#0d8a6a','17%',55,1,['Python','Pandas','LLMs','RAG','CNN','MLOps']],['CSE','#2f5bea','4%',70,0,['Docker','Kubernetes','Redis','React','CI/CD']]];
-$('#orbit').innerHTML=OR.map((r,ri)=>`<div class="ring" style="--i:${r[2]};--s:${r[3]}s;--d:${r[4]?'reverse':'normal'};--e:${r[4]?'normal':'reverse'};--c:${r[1]}">${r[5].map((t,k)=>{const a=k/r[5].length*6.2832+ri;return `<button class="ch" data-r="${r[0]}" style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"><span>${t}</span></button>`}).join('')}</div>`).join('')+'<div class="core">Akra</div>';
+$('#orbit').innerHTML=OR.map((r,ri)=>`<div class="ring" style="--i:${r[2]};--s:${r[3]}s;--d:${r[4]?'reverse':'normal'};--e:${r[4]?'normal':'reverse'};--c:${r[1]}">${r[5].map((t,k)=>{const a=k/r[5].length*6.2832+ri;return `<button class="ch" data-r="${r[0]}" style="left:${50+50*Math.cos(a)}%;top:${50+50*Math.sin(a)}%"><span>${t}</span></button>`}).join('')}</div>`).join('')+'<div class="core">Arka</div>';
 $('#orbit').onclick=e=>{const b=e.target.closest('.ch');if(!b)return;$('#oi').innerHTML=`<b>${b.textContent}</b> shows up in our ${b.dataset.r} projects.`;document.querySelectorAll('.ch').forEach(x=>x.classList.toggle('on',x==b))};
 /* campus game */
 var CM=[['Club room',70,80,'Peer testing: clubmates become your first users and report bugs.'],['Campus lab',330,80,'Campus deployment: the prototype runs live on lab machines.'],['Seminar hall',70,280,'Demo run: faculty and peers try it and give feedback.'],['Event lawn',330,280,'Tech event: real visitors test the prototype in the open.']],cd=new Set(),busy=0;
